@@ -1,0 +1,11 @@
+Bug Title: Double To-Do
+
+Bug Description: To-do items added twice on save
+
+Bug Location: Home
+
+Steps to Reproduce: Type to-do, click save
+
+Expected Behavior: One added
+
+Actual Behavior: Two added

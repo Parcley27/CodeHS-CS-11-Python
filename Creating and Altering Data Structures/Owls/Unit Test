@@ -1,0 +1,11 @@
+# this function should return the number of words that contain "owl"!
+def owl_count(text):
+    owlCount = 0
+    
+    textArray = text.split()
+    
+    for word in textArray:
+        if "owl" in word.lower():
+            owlCount += 1
+    
+    return owlCount

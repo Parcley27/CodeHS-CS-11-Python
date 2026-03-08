@@ -1,0 +1,3 @@
+Compiled langs are compiled into machine code to run faster and smaller on specific machine, and produce errors at compile time
+
+interpreted langs run with the typed code directly, and are slower, and produce errors durring run. They also compine line by line, so an error at the end of the program will not be caught until the end of

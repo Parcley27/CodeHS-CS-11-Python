@@ -1,0 +1,3 @@
+Top down design is where you break down a problem into a set of subproblems. Solutions are stacked together to solve the large problem.
+
+Top down design is really usefull when there are a lot of components that are easily abstracted into other functions or places in code. It makes it easier to read and debug because you don't have repetative code clogging up what could be a loop or function or class or whatever.

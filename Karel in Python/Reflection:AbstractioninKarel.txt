@@ -1,0 +1,3 @@
+Abstraction helps by cleaning up code and making it easier to quickly change or debug.
+
+Documentation helps you understand what the creators of the thing you want labled things as, and how to use their code with your own code. You need to know what they decided for names or inputs/outputs so you can use it yourself.

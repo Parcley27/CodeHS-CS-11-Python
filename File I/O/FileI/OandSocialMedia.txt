@@ -1,0 +1,1 @@
+Users write and read to the TikTok database to access and publish content

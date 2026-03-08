@@ -1,0 +1,21 @@
+apple
+banana
+carrot
+date
+eggplant
+fig
+grape
+honeydew
+iceberg lettuce
+jalapeno
+kale
+lemon
+mango
+nectarine
+orange
+pear
+quince
+raspberry
+strawberry
+tomato
+watermelon

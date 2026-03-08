@@ -1,0 +1,9 @@
+# update this function so it replaces all lowercase 'i's in `text` with '!'
+def exclamation(text):
+    textList = list(text)
+    
+    for index, character in enumerate(textList):
+        if character == "i":
+            textList[index] = "!"
+        
+    return "".join(textList)

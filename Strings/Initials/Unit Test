@@ -1,0 +1,11 @@
+# fill in the body of this function!
+def initials(first, last):
+    text = ""
+    text += first[0]
+    text += "."
+    text += last[0]
+    text += "."
+    
+    return text
+
+print(initials("Peter", "Parker"))

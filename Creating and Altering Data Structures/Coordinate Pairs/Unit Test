@@ -1,0 +1,8 @@
+import math
+
+# fill in this function to return the distance between the two points!
+def distance(first_point, second_point):
+    x = first_point[0] - second_point[0]
+    y = first_point[1] - second_point[1]
+    
+    return math.sqrt((x ** 2) + (y ** 2))

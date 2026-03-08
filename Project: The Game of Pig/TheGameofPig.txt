@@ -1,0 +1,20 @@
+Write your pseudocode here.
+
+while both scores less than 100 {
+    player 1 rolls
+    
+    if roll is 1 {
+        reset p1 score to 0
+        
+    } else {
+        ask for reroll or pass to player 2 {
+            if reroll {
+                repeat
+                
+            } else if player 2 {
+                repeat for player 2
+                
+            }
+        }
+    }
+}

@@ -1,0 +1,1 @@
+print([True if num % 3 == 0 else False for num in range(1, 11)])

@@ -1,0 +1,7 @@
+# update the function body to return the input `string` 
+# with the character at `index` replaced with a dash (-)
+def replace_at_index(string, index):
+    text = list(string)
+    text[index] = "-"
+    
+    return "".join(text)

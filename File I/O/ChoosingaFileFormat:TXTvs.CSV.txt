@@ -1,0 +1,1 @@
+.txt is for text, wheras .csv is for data

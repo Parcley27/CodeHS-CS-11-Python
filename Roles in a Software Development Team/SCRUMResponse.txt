@@ -1,0 +1,7 @@
+A backlog is a prioritized list of tasks or features that need to be completed in a Scrum project
+
+Each iteration is called a sprint because it is a short period where the team focuses on completing a set amount of work efficiently and with urgency
+
+The Scrum framework promotes adaptability, collaboration, continuous improvement, and faster delivery of high quality products 
+
+Potential challenges include difficulty in estimating work, dependency on strong team collaboration, and the need for consistent engagement

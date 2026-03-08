@@ -1,0 +1,4 @@
+Comments are useful when the function of a block isn't readily apparent, for others and especially for yourself if you have multiple files cross-referencing or something.
+
+Information about input or return types, how/when to use it.
+You can also use comments to quickly troubleshoot logic issues or save problematic stuff to come back to later.

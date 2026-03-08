@@ -1,0 +1,4 @@
+# fill in this function to greet the user!
+def greeting(user_info):
+    info = user_info.split()
+    return f"""Hello, {info[0]}! I also enjoy {info[2]}!"""

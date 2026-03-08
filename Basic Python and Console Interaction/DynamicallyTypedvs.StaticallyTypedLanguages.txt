@@ -1,0 +1,3 @@
+Static type langs let you declare something as a given type and can error if provided with a different type
+
+dynamic tyle langs can change types after runtime

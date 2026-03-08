@@ -1,0 +1,3 @@
+Moving away from individual lines to simpler and more readable chunks of code
+
+In Timely, to edit the time of a Date object I've abstracted it into a function with input for the time components, using an abstracted calendar from Apple for the editing.
